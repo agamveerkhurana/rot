@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>Rot</string>
+    <key>CFBundleIdentifier</key>
+    <string>io.github.agamveerkhurana.rot</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Rot</string>
+    <key>CFBundleDisplayName</key>
+    <string>Rot</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.0.0-dev</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.2</string>
+    <key>RotFeatures</key>
+    <array>
+        <string>ask</string>
+        <string>screen</string>
+        <string>providers</string>
+        <string>voice</string>
+        <string>dictation</string>
+        <string>attachments</string>
+        <string>memory</string>
+        <string>web</string>
+        <string>drive</string>
+    </array>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Rot uses your microphone for push-to-talk questions and voice dictation.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Rot turns your speech into text on this Mac when you push to talk or dictate.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Rot captures the display under your cursor only when screen context is enabled.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Rot requests Automation access only when you enable browser URL context or app control actions.</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
